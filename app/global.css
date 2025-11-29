@@ -1,0 +1,18 @@
+    @tailwind base;
+    @tailwind components;
+    @tailwind utilities;
+
+    @layer components{
+        .screen-dark{
+            @apply bg-slate-950
+        }
+        .screen-light{
+            @apple bg-slate-300
+        }
+        .text-dark{
+            @apply text-black
+        }
+        .text-light{
+            @apply text-white
+        }
+    }
